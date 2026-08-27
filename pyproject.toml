@@ -5,8 +5,8 @@ members = ["services/*", "packages/*"]
 line-length = 100
 
 # Pinned platform-wide versions (keep in lockstep — see docs/version-matrix.md)
-# langgraph==1.2.9
-# langchain==1.5.*
-# langchain-core==1.5.2
+# langgraph==1.2.11
+# langchain==1.3.17
+# langchain-core==1.6.0
 # pydantic==2.13.3
 # fastapi==0.136.*
