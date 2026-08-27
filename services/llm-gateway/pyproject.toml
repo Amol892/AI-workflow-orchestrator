@@ -1,0 +1,10 @@
+[project]
+name = "llm-gateway-service"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "litellm",
+    "anthropic",
+    "openai",
+    "fastapi==0.136.0",
+]

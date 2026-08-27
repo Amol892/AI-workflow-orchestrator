@@ -1,0 +1,14 @@
+name: graph-replay-tests
+on: [push, pull_request]
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install orchestrator service
+        run: pip install -e services/orchestrator --break-system-packages -q
+      - name: Run graph replay tests
+        run: pytest services/orchestrator/tests/graph_replay -v

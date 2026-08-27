@@ -1,0 +1,13 @@
+name: otel-version-lint
+on: [push, pull_request]
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail if any service pins OTel independently of packages/otel-base
+        run: |
+          if grep -rl "opentelemetry-sdk==" services/ | grep -v otel-base; then
+            echo "Service pins OTel directly instead of importing packages/otel-base" >&2
+            exit 1
+          fi

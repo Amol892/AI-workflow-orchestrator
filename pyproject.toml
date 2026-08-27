@@ -1,0 +1,12 @@
+[tool.uv.workspace]
+members = ["services/*", "packages/*"]
+
+[tool.ruff]
+line-length = 100
+
+# Pinned platform-wide versions (keep in lockstep — see docs/version-matrix.md)
+# langgraph==1.2.9
+# langchain==1.5.*
+# langchain-core==1.5.2
+# pydantic==2.13.3
+# fastapi==0.136.*

@@ -1,0 +1,8 @@
+[project]
+name = "compute-worker-service"
+version = "0.1.0"
+# Isolated free-threaded runtime — do NOT let this drift onto FastAPI-facing services.
+requires-python = ">=3.14"
+dependencies = [
+    "numpy",
+]

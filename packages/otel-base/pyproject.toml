@@ -1,0 +1,7 @@
+[project]
+name = "otel-base"
+version = "0.1.0"
+dependencies = [
+    "opentelemetry-sdk==1.28.0",
+    "opentelemetry-exporter-otlp==1.28.0",
+]

@@ -1,0 +1,6 @@
+{
+  "name": "orchestrator-platform",
+  "private": true,
+  "workspaces": ["frontend", "packages/*-js"],
+  "engines": { "node": ">=24.0.0" }
+}

@@ -1,0 +1,20 @@
+name: pip-check
+on: [push, pull_request]
+jobs:
+  pip-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install each service and run pip check
+        run: |
+          set -e
+          for svc in services/*/; do
+            if [ -f "${svc}pyproject.toml" ]; then
+              echo "== $svc =="
+              pip install -e "$svc" --break-system-packages -q
+              pip check
+            fi
+          done
